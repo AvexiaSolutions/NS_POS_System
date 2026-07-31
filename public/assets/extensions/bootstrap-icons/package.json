@@ -43,7 +43,7 @@
     "buildTags": "extended"
   },
   "scripts": {
-    "start": "npm run docs-serve",
+    "start": "node init && npm run docs-serve",
     "docs-serve": "hugo server --port 4000 --disableFastRender",
     "docs-build": "hugo --cleanDestinationDir --printUnusedTemplates",
     "docs-test": "npm-run-all docs-build docs-test:vnu",
